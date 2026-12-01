@@ -5,7 +5,7 @@ env_list = ["lint", "type", "3.11", "3.12", "3.13", "3.14", "3.15"]
 description = "Run unit tests"
 deps = [
     "coverage==7.17.3",
-    "deepdiff==9.0.0",
+    "deepdiff==9.2.1",
 ]
 commands = [
     ["coverage", "run", "--branch", "-m", "unittest", "discover", "-v", { replace = "posargs", extend = true} ],
@@ -27,7 +27,7 @@ description = "Run type checker"
 deps = [
     "mypy==2.4.1",
     "sortedcontainers-stubs==2.4.3",
-    "deepdiff==9.0.0",
+    "deepdiff==9.2.1",
 ]
 commands = [
     ["mypy", "-p", "siemens_standard_bom", "-p", "tests", { replace = "posargs", extend = true} ],

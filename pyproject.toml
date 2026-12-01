@@ -43,7 +43,7 @@ packages = [
 [tool.poetry.group.dev.dependencies]
 coverage = "7.17.3"
 flake8 = "7.5.0"
-deepdiff = "9.1.0"
+deepdiff = "9.2.1"
 mypy = "2.4.1"
 tox = "4.67.13"
 sortedcontainers-stubs = "2.4.3"
